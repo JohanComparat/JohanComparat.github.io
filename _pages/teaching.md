@@ -27,4 +27,4 @@ Earlier teaching
 
 Student supervision
 ------
-I have supervised seven PhD students and three Master students; see the [CV](/cv/#supervision).
+I have supervised eight PhD students and three Master students; see the [CV](/cv/#supervision).

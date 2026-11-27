@@ -85,7 +85,7 @@ Collaborations
 
 Publications and talks
 ======
-* More than 230 scientific articles, 16 as first author and 15 led by PhD students I supervised. See [publications](/publications/).
+* 259 scientific articles (216 peer-reviewed; SciX, November 2026), 16 as first author and 16 first-authored by PhD students I supervised; h-index 68. See [publications](/publications/).
 * 157 presentations, including 17 invited conference talks and 34 invited seminars. See [talks](/talks/).
 
 Outreach
